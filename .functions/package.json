@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "SSR for Storefront on Firebase with Cloud Functions",
   "engines": {
-    "node": "22"
+    "node": "22.24.0"
   },
   "main": "index.js",
   "dependencies": {

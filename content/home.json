@@ -1,5 +1,5 @@
 {
-  "meta_title": "Loja Geeklandia",
+  "meta_title": "Doppel Store",
   "meta_description": "",
   "sections": [
     {
@@ -22,7 +22,7 @@
           "link": "https://links.doppelverso.com.br/banners/links/home-slider-2-desktop"
         }
       ],
-      "enabled": false
+      "enabled": true
     },
     {
       "type": "responsive-banner",
@@ -97,7 +97,7 @@
       "full_banner_responsive": false,
       "img": "/img/uploads/1675345524_1621135595_trustvox-desktop2.webp",
       "mobile_img": "/img/uploads/trust_vox_mobile.webp",
-      "enabled": false
+      "enabled": true
     },
     {
       "type": "banners-grid",
@@ -151,6 +151,43 @@
           "img": "https://static.doppelstore.com.br/promo-vigente/posters.jpg",
           "mobile_img": "https://static.doppelstore.com.br/promo-vigente/posters.jpg",
           "link": "/decoracao/posters"
+        }
+      ]
+    },
+    {
+      "type": "banners-grid",
+      "enabled": true,
+      "banners": [
+        {
+          "img": "/img/uploads/banner-mosaico-1.webp",
+          "link": "/mulheres-na-ciencia",
+          "mobile_img": ""
+        },
+        {
+          "img": "/img/uploads/banner-mosaico-13.webp",
+          "link": "/quimica"
+        },
+        {
+          "img": "/img/uploads/banner-mosaico-2.webp",
+          "link": "/cursos"
+        },
+        {
+          "img": "/img/uploads/banner-mosaico-4.webp",
+          "link": "/nosso-manifesto"
+        }
+      ]
+    },
+    {
+      "type": "banners-grid",
+      "enabled": true,
+      "banners": [
+        {
+          "img": "/img/uploads/banner-mosaico-10.webp",
+          "link": "/matematica"
+        },
+        {
+          "img": "/img/uploads/banner-mosaico-8.webp",
+          "link": "/historia"
         }
       ]
     },

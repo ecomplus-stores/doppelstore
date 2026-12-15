@@ -1,19 +1,13 @@
 {
-  "editor.tabSize": 4,
+  "editor.tabSize": 2,
   "files.eol": "\n",
   "files.insertFinalNewline": true,
+  "files.autoSave": "off",
+  "files.autoSaveDelay": 5000,
   "standard.enable": true,
   "files.associations": {
-    "*.html": "html",
-    "*.js": "javascript"
-  },
-  "[vue-html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true
-  },
-  "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true
+    "**/html/*.html": "vue-html",
+    "**/components/*.html": "vue-html"
   },
   "css.validate": false,
   "scss.validate": true

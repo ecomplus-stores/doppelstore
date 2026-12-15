@@ -3,12 +3,11 @@
 }
 
 body {
-  background-color: #26272a !important;
-  color: #fff !important;
-
+  background-color: #161b28 !important;
+  color: #f1f5f9 !important;
 }
 .gift-list-subscription {
-    background-color: #47494c !important;
+    background-color: #313c4d !important;
     width: 100% !important;
 }
 
@@ -22,7 +21,7 @@ body {
 }
 
 .gift-list-subscription{
-  background-color: #47494c!important;
+  background-color: #313c4d!important;
 }
 .gift-list-subscription.cart-checkout{
 max-width:730px;
@@ -63,10 +62,10 @@ max-width:730px;
 }
 
 .bg-custom-primary {
-    background-color: var(--custom-accent-500)!important;
+    background-color: #ff4390!important;
 }
 .bg-custom-primary:hover {
-    background-color: #f6d7a8!important;
+    background-color: #fa71aa!important;
 }
 .bg-custom-info {
     background-color: #5fc5ef!important;
@@ -75,17 +74,17 @@ max-width:730px;
     background-color: #5fc5ef!important;
 }
 .bg-custom-secondary {
-    background-color: #4a4a4c!important;
+    background-color: #393a4b!important;
 }
 .bg-custom-secondary:hover {
-    background-color: #78787a!important;
+    background-color: #575b77!important;
 }
 
 .bg-custom-background {
-    background-color: #2b2b2b!important;
+    background-color: #21222c!important;
 }
 .bg-custom-background:hover {
-    background-color: #555555!important;
+    background-color: #3b3d50!important;
 }
 
 // MODAL
@@ -141,24 +140,3 @@ max-width:730px;
   text-decoration: none;
   cursor: pointer;
 }
-
-// GEEKLANDIA
-.products-carousel__title a, .products-carousel__title span {
-    background: none!important;
-}
-
-.footer__title {
-    color: var(--custom-accent-500)!important;
-}
-
-main .search-engine__nav, main .search__box {
-    background-color: var(--custom-gray-800)!important;
-    color: white;
-}
-    .header__logo {
-        padding: 20px;
-    }
-
-
-
-    .ts-product-reviews-flex[data-v-420d586c]{gap:0px!important}

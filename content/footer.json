@@ -8,6 +8,18 @@
     "title": "Páginas",
     "list": [
       {
+        "text": "Manifesto",
+        "url": "/pages/sobre-nos"
+      },
+      {
+        "text": "Fale com a Doppel",
+        "url": "pages/contato"
+      },
+      {
+        "text": "Prazos, Trocas e Devoluções",
+        "url": "pages/trocas"
+      },
+      {
         "text": "Condições de Entrega",
         "url": "pages/entrega"
       },
@@ -26,12 +38,24 @@
     "title": "Navegação",
     "list": [
       {
-        "text": "Aprenda Se Divertindo",
-        "url": "/aprenda-se-divertindo"
+        "text": "Camisetas",
+        "url": "/camiseta"
       },
       {
-        "text": "Papelaria",
-        "url": "/papelaria"
+        "text": "Camisetas Infantis",
+        "url": "/camiseta-infantil"
+      },
+      {
+        "text": "Estampas",
+        "url": "/estampas"
+      },
+      {
+        "text": "Coleções",
+        "url": "/colecoes"
+      },
+      {
+        "text": "Parceiros",
+        "url": "/parceiros"
       }
     ]
   },

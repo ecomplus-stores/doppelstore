@@ -1,8 +1,13 @@
 {
   "sort_categories": [
-    "dtf-textil",
-    "dtf-uv",
-    "estampas-por-tema"
+    "camisetas",
+    "camiseta-infantil",
+    "papelaria",
+    "aprenda-se-divertindo",
+    "estampas",
+    "colecoes",
+    "parceiros",
+    "saldao"
   ],
   "alphabetical_order": false,
   "phone_wpp": true,

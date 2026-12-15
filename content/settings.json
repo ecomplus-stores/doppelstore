@@ -1,16 +1,16 @@
 {
-  "domain": "estampas.lojageeklandia.com.br",
+  "domain": "www.doppelstore.com.br",
   "currency_symbol": "R$",
-  "primary_color": "#ebae29",
+  "primary_color": "#e9356c",
   "theme": {
     "bootswatch": "_",
     "custom": "_"
   },
-  "bg_color": "#ffffff",
+  "bg_color": "#151b27",
   "repository": "ecomplus-stores/doppelstore",
-  "logo": "/img/uploads/logo-horizontal-text-site.png",
-  "name": "Loja Geeklandia",
-  "short_name": "Loja Geeklandia",
+  "logo": "/img/uploads/site_222.webp",
+  "name": "Doppel Store",
+  "short_name": "Doppel Store",
   "lang": "pt_br",
   "currency": "BRL",
   "mini_logo": "",
@@ -21,6 +21,6 @@
   "secondary_color": "#f4f4f4",
   "icon": "/img/uploads/logo-efeito.webp",
   "store_id": 4566,
-  "description": "Fábrica de DTF para a sua marca, empresa, evento e tudo mais que existe no universo. \nDo núcleo das estrelas, ideia ganham forma.",
+  "description": "Camisetas de poeira das estrelas!",
   "large_icon": "/img/uploads/logo-efeito.webp"
 }

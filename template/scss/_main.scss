@@ -5,7 +5,7 @@
 
 main {
   .account-addresses__card {
-    background-color: $custom-gray-900;
+    background-color: $gray-900;
   }
 
   .close {
@@ -13,15 +13,15 @@ main {
   }
 
   .search__box {
-    background-color: var(--custom-gray-800);
+    background-color: $gray-800;
   }
 
   .search-engine__nav {
-    background-color: var(--custom-gray-800);
+    background-color: $gray-800;
   }
 
   .checkout__info {
-    background-color: $custom-gray-900;
+    background-color: $gray-900;
   }
 
   .minicart__aside {
@@ -30,15 +30,15 @@ main {
 
   .cart__info {
     background-color: $black;
-    border: solid 1px var(--custom-gray-600);
+    border: solid 1px $gray-600;
   }
 
   .login__info {
-    background-color: $custom-gray-900;
+    background-color: $gray-900;
   }
 
   .card-body {
-    background-color: $custom-gray-900;
+    background-color: $gray-900;
   }
 
 }
@@ -62,4 +62,4 @@ main {
 }
 
 @import 'custom-css/styles';
-@import 'custom-css/aigorlaxy';
+@import 'custom-css/igor1523';
